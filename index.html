@@ -1,0 +1,33 @@
+<html>
+
+<head>
+    <title>Calculator</title>
+</head>
+
+<body>
+
+    <h2>Multiplication Calculator</h2>
+
+    <p>First number: <input id="num1"></p>
+    <p>Second number: <input id="num2"></p>
+
+    <button onclick="multiply()">Calculate</button>
+
+    <p>Answer: <span id="answer"></span></p>
+
+    <script>
+        function multiply() {
+            var a=Number(document.getElementById("num1").value);
+            var b=Number(document.getElementById("num2").value);
+            var op=document.getElementById("op").value;
+            var result;
+            
+                result=a*b;
+
+        }    document.getElementById("answer").innerText=result;
+        
+    </script>
+
+</body>
+
+</html>
